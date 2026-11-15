@@ -1,0 +1,16 @@
+{
+  "name": "ender/odyssey-storage",
+  "description": "Optional adapter from Ender general storage to Odyssey plugin administration.",
+  "type": "library",
+  "license": "BSD-3-Clause",
+  "require": {
+    "php": "^8.4",
+    "ender/storage": "^0.1",
+    "galactic-shrine/odyssey-admin": "^0.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "GalacticShrine\\Ender\\OdysseyStorageBridge\\": ""
+    }
+  }
+}
